@@ -8,7 +8,7 @@ A curated directory of product tours, user onboarding, digital adoption and inte
 - [Digital Adoption Platforms (4)](#digital-adoption-platforms)
 - [In-App Resource Centers (2)](#in-app-resource-centers)
 - [Interactive Demos (5)](#interactive-demos)
-- [Onboarding & Product Tour SaaS (5)](#onboarding--product-tour-saas)
+- [Onboarding & Product Tour SaaS (6)](#onboarding--product-tour-saas)
 - [Open-Source Tour Libraries (5)](#open-source-tour-libraries)
 
 
@@ -41,6 +41,7 @@ A curated directory of product tours, user onboarding, digital adoption and inte
 
 - [Appcues](https://www.appcues.com/) - Appcues is a no-code platform for building in-app product tours, onboarding checklists, and feature announcements. It is designed for product and marketing teams focused on user activation and retention. Pricing is paid with tiered plans based on monthly active users. ([Read more](/details/appcues.md)) `Paid` `No-Code` `API` `User Onboarding`
 - [Chameleon](https://chameleon.io/) - Chameleon is an in-app messaging platform for building product tours, tooltips, and surveys without engineering support. It serves product teams focused on user onboarding and feature adoption. Access requires a paid subscription. ([Read more](/details/chameleon.md)) `Paid` `No-Code` `API` `In-App Messaging`
+- [PLG OS](https://www.plgos.com/) - PLG OS is a no-code platform for adding personalized in-app experiences to a SaaS product: onboarding flows and product tours, checklists, in-app help and assistance, feedback surveys, and loyalty and gamification widgets. It is aimed at product and growth teams running product-led growth. Pricing is freemium, with a free tier and paid plans by monthly tracked users. ([Read more](/details/plg-os.md)) `Freemium` `No-Code` `User Onboarding` `In-App Messaging` `Checklists`
 - [Userflow](https://userflow.com/) - Userflow is a no-code user onboarding tool for creating interactive walkthroughs, checklists, and resource centers. It targets product teams that want to guide users inside web applications. Pricing is based on paid subscriptions. ([Read more](/details/userflow.md)) `Paid` `No-Code` `API` `Checklists`
 - [UserGuiding](https://userguiding.com/) - UserGuiding offers a no-code builder for product tours, user onboarding checklists, and NPS surveys. It is designed for SaaS companies to improve user activation and reduce churn. The platform is available through paid plans. ([Read more](/details/userguiding.md)) `Paid` `No-Code` `API` `Checklists`
 - [Userpilot](https://userpilot.com/) - Userpilot provides product adoption tools including in-app flows, tooltips, and user segmentation for SaaS teams. It enables code-free creation of onboarding experiences and collects user feedback. The service is offered on a paid subscription basis. ([Read more](/details/userpilot.md)) `Paid` `No-Code` `API` `User Onboarding`
